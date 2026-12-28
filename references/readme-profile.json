@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 336｜Axial Spirit Seal: keeps the photo and distils its mood into one small metaphysical memory mark — not the event itself but an archetype such as a light source, a doorway, a path or one tiny lone silhouette, drawn into nested frames along a central axis that funnel the eye inward, with wide silent whitespace, restrained print-like or ancient-seal lines with slight hand error, film-like soft diffusion and halation, a near-monochrome palette of deep indigo, midnight blue, tinted black, ivory and soft grey-violet, and only a few tiny inscription-like words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-336 or asks for a metaphysical emblem, liminal seal, sacred minimalism or axial nested-frame symbol from a photo.",
-  "short_description": "中轴神印：把照片收成中轴嵌套框架里一个小剪影、一束光的近单色形而上印记",
+  "short_description": "圆光墨剪影·中轴嵌套构图·蚀刻铜版画：把照片收成中轴嵌套框架里一个小剪影、一束光的近单色形而上印记",
   "zh-CN": {
-    "name": "中轴神印",
+    "name": "圆光墨剪影·中轴嵌套构图·蚀刻铜版画",
+    "old_name": "中轴神印",
+    "open": "一轮大圆占着画面，亮盘、细环、暗窗轮着来。彩色实景褪成近单色的旧纸调子。空处放着几行小字，还点缀着星芒、圆点或细线。",
+    "points": [
+      {
+        "title": "圆环里还留着余火",
+        "text": "夜色火山那张，橙红岩浆压成了淡金色。细圆环一框，喷发就冷成旧印记。可山口还蹿着亮线，轻烟往环里飘，看着倒像还没熄火。",
+        "sample": "sample-03.png"
+      },
+      {
+        "title": "满月底下严肃啃草",
+        "text": "日常小事摆出神圣架势，反差就来了。草坡奶牛那张，三头牛埋头啃草，背后却升起巨月。旁边配着星芒和短句。庄严月光撞上吃草的牛，实在好笑。",
+        "sample": "sample-06.png"
+      }
+    ],
+    "trick": "提示词里的 nested framing，指层层嵌套构图。用圆光、细环和中轴线套住剪影。自己用时配好圆光和细框，剪影就能立出古老印记。",
+    "trick_prompt": "近单色版画风，主体做深色剪影，大圆光、细环与中轴星芒层层嵌套，带旧纸纹理与柔光晕，空处留短句。",
+    "when": "空旷场景里轮廓清楚的照片：海边鸟居、夜色火山或远山峡谷。",
     "tagline": "把照片收成中轴和层层框架里的一枚安静、神秘的形而上小印章。",
     "look": "画面不讲照片里发生了什么，只留下一个原型：一束光源、一道入口、一条路，或一个很小的孤独剪影。几层几何框架沿中轴一层套一层，把视线收向深处，主体缩得很小，四周是大片沉默的留白。线条像版画或古老印记，克制、略带手工误差，带一点胶片般的柔光和光晕。颜色接近单色，深靛蓝、午夜蓝、带色调的黑、象牙白和灰紫，白像光在扩散。只有零星几个像铭文或档案笔记的小字。",
     "traits": [
